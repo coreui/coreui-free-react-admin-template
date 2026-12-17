@@ -49,10 +49,7 @@
     "globals": "^17.15.0",
     "postcss": "^8.5.35",
     "prettier": "3.10.3",
-    "sass": "^2.1.0",
+    "sass": "^1.109.0",
     "vite": "^8.4.4"
-  },
-  "overrides": {
-    "sass": "$sass"
   }
 }
